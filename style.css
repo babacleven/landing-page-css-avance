@@ -1,0 +1,166 @@
+/* =========================
+   RESET & BASE
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+
+/* VARIABLES */
+:root {
+  --primary: #3b82f6;
+  --dark: #0f172a;
+  --card: #1e293b;
+  --text: #e2e8f0;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  padding: 40px 60px;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  gap: 40px;
+}
+
+.hero-content img {
+  width: 500px;
+  border-radius: 10px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn-primary {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: var(--primary);
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+/* =========================
+   FEATURES
+========================= */
+.features {
+  padding: 60px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* pseudo-classe */
+.card:first-of-type {
+  border: 2px solid var(--primary);
+}
+
+/* =========================
+   TESTIMONIALS
+========================= */
+.testimonials {
+  padding: 60px;
+}
+
+.testimonial {
+  background: var(--card);
+  padding: 20px;
+  margin-top: 10px;
+}
+
+/* combinateur + */
+.testimonial + .testimonial {
+  margin-top: 20px;
+}
+
+/* =========================
+   PRICING
+========================= */
+.pricing {
+  padding: 60px;
+}
+
+.price-card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* nth-child */
+.price-card:nth-child(2) {
+  border: 2px solid var(--primary);
+  transform: scale(1.05);
+}
+
+/* =========================
+   CTA
+========================= */
+.cta {
+  padding: 60px;
+  text-align: center;
+  background: #1e293b;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid #334155;
+}
