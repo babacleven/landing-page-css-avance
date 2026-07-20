@@ -35,4 +35,4 @@ Ouvrir `index.html` dans un navigateur.
 
 ---
 
-Réalisé par HIRWA Jean Baptiste
+Réalisé par BABA Arsitote Cleven
